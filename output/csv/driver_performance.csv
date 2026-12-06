@@ -1,0 +1,13 @@
+﻿driver_id,driver_name,region,driver_status,total_orders,successful_deliveries,failed_deliveries,in_progress,success_rate_pct,avg_delivery_minutes,cod_cash_collected,cod_cash_remitted,cod_cash_on_hand
+1,Lê Mạnh Hải,Inner City,Active,16,14,1,1,93.3,168,18440000,18440000,0
+2,Phạm Minh Hùng,Inner City,Active,12,10,1,1,90.9,195,11138000,11138000,0
+3,Lê Hữu Long,Inner City,Active,19,17,2,0,89.5,175,23536000,23536000,0
+4,Vũ Văn Tuấn,Inner City,Active,18,13,4,1,76.5,149,18468000,18468000,0
+5,Tạ Bảo Hà,Inner City,Active,12,10,2,0,83.3,184,23670000,23670000,0
+6,Nguyễn Tuấn Vinh,Inner City,Active,17,12,3,2,80.0,176,8139000,4549000,3590000
+7,Nguyễn Minh Kiên,Inner City,Active,15,14,1,0,93.3,168,19033000,18820000,213000
+8,Đỗ Quang Thắng,Inner City,On Leave,11,11,0,0,100.0,190,16465000,16465000,0
+9,Trần Văn Hải,Inter-Province,Active,17,15,2,0,88.2,262,24985000,23885000,1100000
+10,Lê Văn Nam,Inter-Province,Active,8,8,0,0,100.0,281,18060000,18060000,0
+11,Lương Hữu Tuấn,Inter-Province,Active,15,13,2,0,86.7,274,10993000,10993000,0
+12,Đỗ Mạnh Sơn,Inter-Province,Active,11,9,2,0,81.8,253,5265000,5265000,0

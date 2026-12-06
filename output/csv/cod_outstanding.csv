@@ -1,0 +1,7 @@
+﻿order_id,customer_name,receiver_name,receiver_phone,delivery_date,cod_amount,amount_collected,remaining_amount,days_since_delivery
+42,Lương Đức Sơn,Dương Văn Hiếu,0991141281,2026-04-08 14:04:00,4360000,2039000,2321000,223
+56,Nguyễn Minh Huyền,Đỗ Mai Thủy,0818187613,2026-05-16 20:28:00,2920000,1112000,1808000,185
+66,Đinh Thu Quỳnh,Vũ Xuân Anh,0933981341,2026-06-10 15:25:00,1485000,698000,787000,160
+107,Lương Đức Sơn,Phan Xuân Lâm,0897884032,2026-08-26 16:59:00,1455000,764000,691000,83
+91,Lê Công Hùng,Tạ Minh Thảo,0866241525,2026-08-02 22:42:00,1085000,484000,601000,107
+9,Vũ Đức Quân,Tạ Bảo Thủy,0343064089,2026-01-16 23:28:00,340000,153000,187000,305

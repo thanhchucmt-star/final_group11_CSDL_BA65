@@ -1,0 +1,147 @@
+﻿order_id,fleet,n_attempts,lead_hours
+1,Inner City,1,10.35
+2,Inner City,1,9.3667
+3,Inner City,1,5.1333
+4,Inter-Province,1,7.6167
+5,Inner City,1,5.2333
+6,Inner City,1,7.05
+8,Inner City,1,9.7
+9,Inner City,1,7.8667
+10,Inner City,1,5.8
+11,Inner City,1,8.9833
+12,Inter-Province,1,12.0167
+13,Inter-Province,1,13.4833
+14,Inner City,1,8.8667
+15,Inner City,1,5.35
+16,Inner City,2,34.0667
+17,Inner City,1,8.5833
+18,Inter-Province,1,6.5667
+19,Inter-Province,1,9.5
+20,Inner City,1,5.6333
+22,Inner City,1,4.7
+23,Inter-Province,1,7.3833
+24,Inner City,1,7.8667
+25,Inter-Province,1,9.75
+26,Inter-Province,2,29.4167
+27,Inter-Province,1,5.0667
+28,Inter-Province,2,33.9833
+29,Inner City,1,8.5333
+30,Inner City,1,5.9667
+31,Inter-Province,1,6.3167
+32,Inner City,1,6.1833
+33,Inter-Province,1,5.8
+34,Inter-Province,1,9.8333
+35,Inner City,1,4.3667
+36,Inner City,1,7.9167
+37,Inner City,1,5.6
+38,Inner City,1,4.7
+39,Inner City,1,7.4
+40,Inter-Province,1,8.2833
+41,Inner City,1,7.65
+42,Inner City,1,3.2167
+43,Inter-Province,1,8.7667
+44,Inner City,1,5.3167
+45,Inner City,1,9.7333
+46,Inter-Province,1,7.95
+47,Inner City,1,3.9667
+48,Inner City,2,36.5333
+49,Inter-Province,1,9.9333
+50,Inner City,2,23.5333
+51,Inner City,1,8.4333
+52,Inner City,1,7.2833
+53,Inter-Province,2,29.0
+54,Inner City,1,5.8667
+55,Inner City,1,8.1167
+56,Inter-Province,1,6.2833
+57,Inner City,1,5.3167
+58,Inner City,1,7.6167
+59,Inter-Province,1,8.4167
+60,Inner City,1,5.1833
+62,Inner City,1,9.2
+63,Inner City,1,5.8
+64,Inter-Province,1,8.9167
+65,Inner City,1,7.3167
+66,Inner City,1,3.7167
+67,Inner City,1,9.6333
+68,Inner City,1,6.85
+69,Inner City,1,9.8167
+70,Inner City,1,7.8667
+72,Inner City,1,8.8167
+73,Inter-Province,1,9.6
+74,Inter-Province,1,7.1667
+75,Inner City,2,37.0167
+76,Inner City,2,32.9333
+77,Inner City,1,9.2333
+78,Inner City,1,9.8667
+79,Inter-Province,1,8.5833
+80,Inter-Province,1,5.8333
+81,Inner City,1,8.6
+82,Inner City,1,5.8167
+83,Inter-Province,1,8.2167
+84,Inner City,1,4.4333
+85,Inner City,1,8.85
+86,Inner City,1,10.1167
+87,Inner City,1,7.45
+88,Inter-Province,1,9.6167
+89,Inner City,1,4.2833
+90,Inner City,1,10.0333
+91,Inner City,1,3.7333
+92,Inner City,1,3.35
+93,Inter-Province,1,8.1
+94,Inner City,1,6.6333
+95,Inner City,1,4.8167
+96,Inner City,1,5.0
+97,Inner City,1,6.45
+98,Inner City,1,9.2667
+99,Inner City,2,33.0667
+100,Inner City,1,6.5333
+101,Inner City,1,5.85
+102,Inner City,1,5.8167
+103,Inter-Province,1,8.5667
+104,Inter-Province,1,8.4667
+105,Inter-Province,1,8.3
+107,Inner City,1,5.75
+108,Inner City,1,4.0167
+109,Inner City,1,6.5833
+110,Inner City,1,7.3167
+111,Inter-Province,1,10.6667
+112,Inner City,1,8.65
+113,Inter-Province,1,6.05
+114,Inner City,1,9.7167
+115,Inter-Province,1,8.1333
+116,Inner City,1,5.9833
+117,Inner City,1,9.2167
+118,Inner City,1,6.8
+119,Inner City,1,6.4167
+120,Inner City,1,5.45
+121,Inner City,1,8.0333
+122,Inner City,1,8.5333
+123,Inter-Province,1,5.9
+124,Inner City,1,7.8333
+125,Inter-Province,1,10.85
+126,Inter-Province,1,9.0
+127,Inter-Province,2,38.7167
+130,Inner City,1,6.85
+131,Inner City,1,6.7333
+132,Inner City,1,9.3833
+134,Inner City,1,9.9833
+136,Inter-Province,2,21.8667
+137,Inter-Province,1,7.5833
+138,Inner City,1,7.2667
+139,Inter-Province,1,9.7833
+140,Inner City,2,21.25
+141,Inner City,1,6.4167
+142,Inner City,1,9.8833
+143,Inner City,1,6.3
+144,Inner City,2,32.3667
+145,Inner City,2,30.8667
+146,Inter-Province,1,13.05
+147,Inner City,1,10.3
+148,Inner City,1,9.55
+149,Inner City,1,6.2667
+150,Inner City,1,4.2
+152,Inter-Province,1,6.2833
+153,Inner City,1,7.15
+154,Inter-Province,1,12.5333
+155,Inner City,1,9.7833
+157,Inter-Province,1,11.9833

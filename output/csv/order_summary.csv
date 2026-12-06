@@ -1,0 +1,158 @@
+﻿order_id,order_date,customer_name,business_name,driver_name,order_status,overall_status,shipping_fee,fee_status,cod_amount,total_collected,cod_remaining,cod_status
+14,2026-01-27 11:44:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Nguyễn Minh Kiên,Delivered,Paid,33000,Paid,0,0,0,Not Required
+27,2026-02-21 18:20:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Lê Văn Nam,Delivered,Paid,46000,Paid,525000,525000,0,Fully Collected
+36,2026-03-10 16:46:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Tạ Bảo Hà,Delivered,Paid,33000,Paid,3220000,3220000,0,Fully Collected
+37,2026-03-14 12:46:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Nguyễn Minh Kiên,Delivered,Paid,40000,Paid,1385000,1385000,0,Fully Collected
+38,2026-03-21 09:11:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Vũ Văn Tuấn,Delivered,Paid,29000,Paid,0,0,0,Not Required
+43,2026-04-11 18:41:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Trần Văn Hải,Delivered,Paid,62000,Paid,3545000,3545000,0,Fully Collected
+49,2026-05-03 13:38:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Lê Văn Nam,Delivered,Paid,46000,Paid,4265000,4265000,0,Fully Collected
+101,2026-08-19 10:33:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Lê Mạnh Hải,Delivered,Paid,33000,Paid,3275000,3275000,0,Fully Collected
+110,2026-08-28 10:24:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Nguyễn Minh Kiên,Delivered,Paid,37000,Paid,0,0,0,Not Required
+138,2026-10-19 18:08:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Nguyễn Tuấn Vinh,Delivered,Paid,26000,Paid,0,0,0,Not Required
+155,2026-11-15 13:37:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Lê Hữu Long,Delivered,Delivered,32000,Unpaid,0,0,0,Not Required
+157,2026-11-16 09:32:00,Nguyễn Đức Đạt,Mỹ phẩm Đạt Store,Đỗ Mạnh Sơn,Delivered,Delivered,73000,Unpaid,0,0,0,Not Required
+9,2026-01-16 15:36:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Đỗ Quang Thắng,Delivered,Delivered,39000,Partially Paid,340000,153000,187000,Partially Collected
+12,2026-01-25 12:04:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Đỗ Mạnh Sơn,Delivered,Paid,73000,Paid,0,0,0,Not Required
+23,2026-02-17 11:41:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Đỗ Mạnh Sơn,Delivered,Paid,73000,Paid,3645000,3645000,0,Fully Collected
+26,2026-02-21 14:31:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Đỗ Mạnh Sơn,Delivered,Paid,46000,Paid,0,0,0,Not Required
+48,2026-05-03 11:34:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Lê Hữu Long,Delivered,Paid,27000,Paid,1370000,1370000,0,Fully Collected
+52,2026-05-13 09:51:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Đỗ Quang Thắng,Delivered,Delivered,39000,Unpaid,4410000,4410000,0,Fully Collected
+63,2026-06-03 07:58:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Lê Hữu Long,Delivered,Paid,27000,Paid,0,0,0,Not Required
+79,2026-07-03 11:58:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Trần Văn Hải,Delivered,Paid,46000,Paid,0,0,0,Not Required
+97,2026-08-16 14:58:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Vũ Văn Tuấn,Delivered,Paid,27000,Paid,0,0,0,Not Required
+134,2026-10-18 13:13:00,Vũ Đức Quân,Mỹ phẩm Quân Mart,Lê Mạnh Hải,Delivered,Paid,27000,Paid,0,0,0,Not Required
+13,2026-01-25 17:47:00,Vũ Khánh Yến,Mỹ phẩm Yến Shop,Lê Văn Nam,Delivered,Paid,73000,Paid,0,0,0,Not Required
+25,2026-02-20 16:15:00,Vũ Khánh Yến,Mỹ phẩm Yến Shop,Lương Hữu Tuấn,Delivered,Delivered,61000,Partially Paid,525000,525000,0,Fully Collected
+62,2026-05-25 19:10:00,Vũ Khánh Yến,Mỹ phẩm Yến Shop,Nguyễn Minh Kiên,Delivered,Paid,39000,Paid,275000,275000,0,Fully Collected
+120,2026-09-11 19:06:00,Vũ Khánh Yến,Mỹ phẩm Yến Shop,Nguyễn Tuấn Vinh,Delivered,Paid,35000,Paid,0,0,0,Not Required
+10,2026-01-22 07:27:00,Nguyễn Xuân Kiên,Sách Kiên Shop,Lê Mạnh Hải,Delivered,Paid,35000,Paid,0,0,0,Not Required
+69,2026-06-15 15:21:00,Nguyễn Xuân Kiên,Sách Kiên Shop,Tạ Bảo Hà,Delivered,Paid,31000,Paid,4055000,4055000,0,Fully Collected
+92,2026-08-07 15:21:00,Nguyễn Xuân Kiên,Sách Kiên Shop,Nguyễn Minh Kiên,Delivered,Paid,28000,Paid,3395000,3395000,0,Fully Collected
+145,2026-11-01 13:46:00,Nguyễn Xuân Kiên,Sách Kiên Shop,Nguyễn Minh Kiên,Delivered,Paid,28000,Paid,600000,600000,0,Fully Collected
+166,2026-11-17 14:45:00,Nguyễn Xuân Kiên,Sách Kiên Shop,,Pending,Pending,29000,Unpaid,285000,0,285000,Uncollected
+60,2026-05-25 12:29:00,Lê Công Hùng,Thực phẩm sạch Hùng House,Lê Hữu Long,Delivered,Paid,28000,Paid,0,0,0,Not Required
+67,2026-06-10 18:14:00,Lê Công Hùng,Thực phẩm sạch Hùng House,Tạ Bảo Hà,Delivered,Paid,35000,Paid,4165000,4165000,0,Fully Collected
+91,2026-08-02 18:58:00,Lê Công Hùng,Thực phẩm sạch Hùng House,Lê Hữu Long,Delivered,Delivered,21000,Unpaid,1085000,484000,601000,Partially Collected
+104,2026-08-23 11:52:00,Lê Công Hùng,Thực phẩm sạch Hùng House,Lê Văn Nam,Delivered,Paid,49000,Paid,3030000,3030000,0,Fully Collected
+114,2026-09-04 18:51:00,Lê Công Hùng,Thực phẩm sạch Hùng House,Lê Mạnh Hải,Delivered,Paid,28000,Paid,0,0,0,Not Required
+117,2026-09-09 09:52:00,Lê Công Hùng,Thực phẩm sạch Hùng House,Lê Mạnh Hải,Delivered,Paid,28000,Paid,0,0,0,Not Required
+126,2026-09-29 13:19:00,Lê Công Hùng,Thực phẩm sạch Hùng House,Lương Hữu Tuấn,Delivered,Paid,49000,Paid,4450000,4450000,0,Fully Collected
+42,2026-04-08 10:51:00,Lương Đức Sơn,Thời trang Sơn Store,Nguyễn Minh Kiên,Delivered,Delivered,33000,Paid,4360000,2039000,2321000,Partially Collected
+73,2026-06-20 19:29:00,Lương Đức Sơn,Thời trang Sơn Store,Đỗ Mạnh Sơn,Delivered,Paid,73000,Paid,600000,600000,0,Fully Collected
+74,2026-06-22 09:38:00,Lương Đức Sơn,Thời trang Sơn Store,Lê Văn Nam,Delivered,Paid,50000,Paid,0,0,0,Not Required
+81,2026-07-04 18:46:00,Lương Đức Sơn,Thời trang Sơn Store,Nguyễn Tuấn Vinh,Delivered,Paid,38000,Paid,0,0,0,Not Required
+107,2026-08-26 11:14:00,Lương Đức Sơn,Thời trang Sơn Store,Lê Hữu Long,Delivered,Delivered,25000,Paid,1455000,764000,691000,Partially Collected
+127,2026-10-02 15:14:00,Lương Đức Sơn,Thời trang Sơn Store,Trần Văn Hải,Delivered,Paid,50000,Paid,1205000,1205000,0,Fully Collected
+147,2026-11-06 13:23:00,Lương Đức Sơn,Thời trang Sơn Store,Vũ Văn Tuấn,Delivered,Delivered,36000,Unpaid,2440000,2440000,0,Fully Collected
+3,2025-12-13 18:43:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Nguyễn Minh Kiên,Delivered,Paid,28000,Paid,2550000,2550000,0,Fully Collected
+18,2026-02-04 08:57:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Đỗ Mạnh Sơn,Delivered,Paid,44000,Paid,2550000,2550000,0,Fully Collected
+19,2026-02-05 08:58:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Lương Hữu Tuấn,Delivered,Paid,49000,Paid,2520000,2520000,0,Fully Collected
+40,2026-04-01 11:02:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Lương Hữu Tuấn,Delivered,Paid,52000,Paid,0,0,0,Not Required
+41,2026-04-07 17:56:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Lê Mạnh Hải,Delivered,Paid,27000,Paid,3485000,3485000,0,Fully Collected
+44,2026-04-12 13:49:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Vũ Văn Tuấn,Delivered,Paid,24000,Paid,1450000,1450000,0,Fully Collected
+54,2026-05-15 10:11:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Lê Hữu Long,Delivered,Paid,29000,Paid,3225000,3225000,0,Fully Collected
+65,2026-06-05 16:43:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Nguyễn Tuấn Vinh,Delivered,Paid,24000,Paid,1845000,1845000,0,Fully Collected
+75,2026-06-22 16:24:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Vũ Văn Tuấn,Delivered,Paid,32000,Paid,1415000,1415000,0,Fully Collected
+96,2026-08-15 07:13:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Tạ Bảo Hà,Delivered,Paid,29000,Paid,0,0,0,Not Required
+143,2026-10-29 10:01:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Lê Hữu Long,Delivered,Paid,32000,Paid,0,0,0,Not Required
+154,2026-11-15 13:04:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,Trần Văn Hải,Delivered,Paid,71000,Paid,0,0,0,Not Required
+161,2026-11-17 07:00:00,Lê Hồng Hương,Phụ kiện điện thoại Hương Shop,,Pending,Pending,32000,Paid,0,0,0,Not Required
+1,2025-12-10 17:03:00,Nguyễn Minh Huyền,Đồ gia dụng Huyền Shop,Lê Mạnh Hải,Delivered,Paid,40000,Paid,3200000,3200000,0,Fully Collected
+15,2026-01-27 12:46:00,Nguyễn Minh Huyền,Đồ gia dụng Huyền Shop,Lê Hữu Long,Delivered,Paid,32000,Paid,4425000,4425000,0,Fully Collected
+85,2026-07-20 11:05:00,Nguyễn Minh Huyền,Đồ gia dụng Huyền Shop,Nguyễn Tuấn Vinh,Delivered,Paid,36000,Paid,940000,940000,0,Fully Collected
+95,2026-08-14 16:28:00,Nguyễn Minh Huyền,Đồ gia dụng Huyền Shop,Nguyễn Tuấn Vinh,Delivered,Paid,40000,Paid,0,0,0,Not Required
+112,2026-08-31 15:41:00,Nguyễn Minh Huyền,Đồ gia dụng Huyền Shop,Đỗ Quang Thắng,Delivered,Paid,42000,Paid,0,0,0,Not Required
+149,2026-11-10 10:06:00,Nguyễn Minh Huyền,Đồ gia dụng Huyền Shop,Lê Hữu Long,Delivered,Paid,39000,Paid,1265000,1265000,0,Fully Collected
+45,2026-04-13 11:53:00,Vũ Quang Vinh,Giày dép Vinh Mart,Tạ Bảo Hà,Delivered,Delivered,32000,Partially Paid,3485000,3485000,0,Fully Collected
+64,2026-06-05 15:49:00,Vũ Quang Vinh,Giày dép Vinh Mart,Lương Hữu Tuấn,Delivered,Paid,62000,Paid,3745000,3745000,0,Fully Collected
+93,2026-08-08 08:24:00,Vũ Quang Vinh,Giày dép Vinh Mart,Lê Văn Nam,Delivered,Paid,73000,Paid,3020000,3020000,0,Fully Collected
+108,2026-08-27 18:04:00,Vũ Quang Vinh,Giày dép Vinh Mart,Lê Mạnh Hải,Delivered,Paid,35000,Paid,0,0,0,Not Required
+113,2026-09-02 07:04:00,Vũ Quang Vinh,Giày dép Vinh Mart,Trần Văn Hải,Delivered,Paid,62000,Paid,4015000,4015000,0,Fully Collected
+163,2026-11-17 08:04:00,Vũ Quang Vinh,Giày dép Vinh Mart,,Pending,Pending,62000,Paid,0,0,0,Not Required
+16,2026-01-30 08:38:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Nguyễn Minh Kiên,Delivered,Paid,31000,Paid,190000,190000,0,Fully Collected
+24,2026-02-19 08:14:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Nguyễn Minh Kiên,Delivered,Delivered,35000,Unpaid,4435000,4435000,0,Fully Collected
+29,2026-02-25 12:49:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Nguyễn Tuấn Vinh,Delivered,Paid,35000,Paid,4145000,4145000,0,Fully Collected
+51,2026-05-09 19:59:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Đỗ Quang Thắng,Delivered,Paid,28000,Paid,4150000,4150000,0,Fully Collected
+59,2026-05-21 16:23:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Lương Hữu Tuấn,Delivered,Paid,47000,Paid,260000,260000,0,Fully Collected
+80,2026-07-04 16:49:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Trần Văn Hải,Delivered,Paid,63000,Paid,4355000,4355000,0,Fully Collected
+87,2026-07-23 18:45:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Vũ Văn Tuấn,Delivered,Paid,32000,Paid,0,0,0,Not Required
+99,2026-08-18 19:30:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Vũ Văn Tuấn,Delivered,Delivered,36000,Partially Paid,2660000,2660000,0,Fully Collected
+115,2026-09-06 11:12:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Lê Văn Nam,Delivered,Paid,47000,Paid,3890000,3890000,0,Fully Collected
+121,2026-09-17 13:17:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Phạm Minh Hùng,Delivered,Delivered,36000,Partially Paid,3295000,3295000,0,Fully Collected
+153,2026-11-15 10:08:00,Nguyễn Khánh Hoa,Văn phòng phẩm Hoa Shop,Nguyễn Tuấn Vinh,Delivered,Paid,36000,Paid,3590000,3590000,0,Fully Collected
+33,2026-03-01 15:30:00,Bùi Văn Thắng,Đồ gia dụng Thắng Mart,Trần Văn Hải,Delivered,Paid,50000,Paid,1100000,1100000,0,Fully Collected
+35,2026-03-09 10:32:00,Bùi Văn Thắng,Đồ gia dụng Thắng Mart,Tạ Bảo Hà,Delivered,Paid,24000,Paid,235000,235000,0,Fully Collected
+57,2026-05-17 16:13:00,Bùi Văn Thắng,Đồ gia dụng Thắng Mart,Vũ Văn Tuấn,Delivered,Paid,28000,Paid,4035000,4035000,0,Fully Collected
+72,2026-06-19 16:19:00,Bùi Văn Thắng,Đồ gia dụng Thắng Mart,Nguyễn Tuấn Vinh,Delivered,Paid,37000,Paid,1175000,1175000,0,Fully Collected
+77,2026-07-02 13:14:00,Bùi Văn Thắng,Đồ gia dụng Thắng Mart,Nguyễn Minh Kiên,Delivered,Paid,32000,Paid,0,0,0,Not Required
+151,2026-11-15 04:53:00,Bùi Văn Thắng,Đồ gia dụng Thắng Mart,Phạm Minh Hùng,In Transit,In Transit,37000,Unpaid,3740000,0,3740000,Uncollected
+159,2026-11-17 01:21:00,Bùi Văn Thắng,Đồ gia dụng Thắng Mart,Nguyễn Tuấn Vinh,In Transit,In Transit,39000,Paid,0,0,0,Not Required
+162,2026-11-17 07:54:00,Bùi Văn Thắng,Đồ gia dụng Thắng Mart,,Pending,Pending,61000,Paid,3415000,0,3415000,Uncollected
+11,2026-01-24 18:10:00,Phạm Minh Anh,Thời trang Anh House,Đỗ Quang Thắng,Delivered,Paid,32000,Paid,3745000,3745000,0,Fully Collected
+34,2026-03-08 14:45:00,Phạm Minh Anh,Thời trang Anh House,Trần Văn Hải,Delivered,Paid,46000,Paid,2870000,2870000,0,Fully Collected
+82,2026-07-06 07:33:00,Phạm Minh Anh,Thời trang Anh House,Vũ Văn Tuấn,Delivered,Paid,32000,Paid,2630000,2630000,0,Fully Collected
+86,2026-07-21 16:53:00,Phạm Minh Anh,Thời trang Anh House,Nguyễn Minh Kiên,Delivered,Paid,37000,Paid,1170000,1170000,0,Fully Collected
+90,2026-08-01 08:38:00,Phạm Minh Anh,Thời trang Anh House,Đỗ Quang Thắng,Delivered,Paid,35000,Paid,0,0,0,Not Required
+98,2026-08-18 09:01:00,Phạm Minh Anh,Thời trang Anh House,Phạm Minh Hùng,Delivered,Paid,32000,Paid,0,0,0,Not Required
+130,2026-10-04 14:42:00,Phạm Minh Anh,Thời trang Anh House,Tạ Bảo Hà,Delivered,Paid,32000,Paid,0,0,0,Not Required
+6,2026-01-12 07:14:00,Bùi Xuân Nam,Đồ handmade Nam House,Phạm Minh Hùng,Delivered,Paid,31000,Paid,0,0,0,Not Required
+8,2026-01-16 10:21:00,Bùi Xuân Nam,Đồ handmade Nam House,Tạ Bảo Hà,Delivered,Paid,31000,Paid,2125000,2125000,0,Fully Collected
+30,2026-02-27 07:12:00,Bùi Xuân Nam,Đồ handmade Nam House,Đỗ Quang Thắng,Delivered,Paid,29000,Paid,3320000,3320000,0,Fully Collected
+31,2026-02-27 11:51:00,Bùi Xuân Nam,Đồ handmade Nam House,Trần Văn Hải,Delivered,Paid,49000,Paid,0,0,0,Not Required
+32,2026-03-01 08:55:00,Bùi Xuân Nam,Đồ handmade Nam House,Lê Hữu Long,Delivered,Paid,32000,Paid,3870000,3870000,0,Fully Collected
+58,2026-05-20 09:47:00,Bùi Xuân Nam,Đồ handmade Nam House,Lê Mạnh Hải,Delivered,Paid,29000,Paid,2295000,2295000,0,Fully Collected
+68,2026-06-12 17:36:00,Bùi Xuân Nam,Đồ handmade Nam House,Đỗ Quang Thắng,Delivered,Paid,27000,Paid,1905000,1905000,0,Fully Collected
+88,2026-07-24 15:06:00,Bùi Xuân Nam,Đồ handmade Nam House,Lương Hữu Tuấn,Delivered,Paid,52000,Paid,305000,305000,0,Fully Collected
+89,2026-08-01 07:54:00,Bùi Xuân Nam,Đồ handmade Nam House,Lê Mạnh Hải,Delivered,Delivered,21000,Partially Paid,0,0,0,Not Required
+102,2026-08-21 17:32:00,Bùi Xuân Nam,Đồ handmade Nam House,Phạm Minh Hùng,Delivered,Paid,29000,Paid,1315000,1315000,0,Fully Collected
+103,2026-08-22 11:41:00,Bùi Xuân Nam,Đồ handmade Nam House,Lương Hữu Tuấn,Delivered,Delivered,52000,Unpaid,0,0,0,Not Required
+105,2026-08-23 14:55:00,Bùi Xuân Nam,Đồ handmade Nam House,Trần Văn Hải,Delivered,Paid,52000,Paid,875000,875000,0,Fully Collected
+140,2026-10-25 09:52:00,Bùi Xuân Nam,Đồ handmade Nam House,Lê Mạnh Hải,Delivered,Paid,29000,Paid,3750000,3750000,0,Fully Collected
+150,2026-11-10 11:56:00,Bùi Xuân Nam,Đồ handmade Nam House,Lê Hữu Long,Delivered,Paid,33000,Paid,3115000,3115000,0,Fully Collected
+4,2026-01-01 15:43:00,Lê Đức Dũng,Mỹ phẩm Dũng Store,Trần Văn Hải,Delivered,Paid,73000,Paid,200000,200000,0,Fully Collected
+70,2026-06-17 11:27:00,Lê Đức Dũng,Mỹ phẩm Dũng Store,Nguyễn Tuấn Vinh,Delivered,Paid,39000,Paid,0,0,0,Not Required
+76,2026-07-01 11:05:00,Lê Đức Dũng,Mỹ phẩm Dũng Store,Lê Hữu Long,Delivered,Paid,33000,Paid,0,0,0,Not Required
+78,2026-07-03 10:31:00,Lê Đức Dũng,Mỹ phẩm Dũng Store,Đỗ Quang Thắng,Delivered,Paid,37000,Paid,0,0,0,Not Required
+83,2026-07-14 08:33:00,Lê Đức Dũng,Mỹ phẩm Dũng Store,Trần Văn Hải,Delivered,Paid,46000,Paid,0,0,0,Not Required
+94,2026-08-08 14:27:00,Lê Đức Dũng,Mỹ phẩm Dũng Store,Vũ Văn Tuấn,Delivered,Paid,39000,Paid,365000,365000,0,Fully Collected
+122,2026-09-18 12:16:00,Lê Đức Dũng,Mỹ phẩm Dũng Store,Phạm Minh Hùng,Delivered,Paid,39000,Paid,1590000,1590000,0,Fully Collected
+146,2026-11-01 16:08:00,Lê Đức Dũng,Mỹ phẩm Dũng Store,Lương Hữu Tuấn,Delivered,Paid,73000,Paid,2815000,2815000,0,Fully Collected
+47,2026-04-30 13:04:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Đỗ Quang Thắng,Delivered,Paid,28000,Paid,100000,100000,0,Fully Collected
+53,2026-05-13 11:42:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Lương Hữu Tuấn,Delivered,Paid,46000,Paid,0,0,0,Not Required
+66,2026-06-10 11:42:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Nguyễn Minh Kiên,Delivered,Delivered,34000,Paid,1485000,698000,787000,Partially Collected
+84,2026-07-16 17:22:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Tạ Bảo Hà,Delivered,Paid,39000,Paid,4465000,4465000,0,Fully Collected
+100,2026-08-19 07:57:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Vũ Văn Tuấn,Delivered,Delivered,28000,Unpaid,1560000,1560000,0,Fully Collected
+118,2026-09-10 11:57:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Nguyễn Minh Kiên,Delivered,Paid,35000,Paid,3385000,3385000,0,Fully Collected
+124,2026-09-24 15:49:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Lê Hữu Long,Delivered,Paid,28000,Paid,1625000,1625000,0,Fully Collected
+139,2026-10-24 08:03:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Đỗ Mạnh Sơn,Delivered,Paid,50000,Paid,0,0,0,Not Required
+141,2026-10-27 07:53:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Phạm Minh Hùng,Delivered,Paid,35000,Paid,0,0,0,Not Required
+152,2026-11-15 08:53:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Đỗ Mạnh Sơn,Delivered,Delivered,53000,Unpaid,0,0,0,Not Required
+160,2026-11-17 04:34:00,Đinh Thu Quỳnh,Đồ gia dụng Quỳnh House,Nguyễn Tuấn Vinh,In Transit,In Transit,34000,Paid,0,0,0,Not Required
+22,2026-02-16 09:01:00,Hoàng Hữu Long,(individual),Phạm Minh Hùng,Delivered,Paid,35000,Paid,145000,145000,0,Fully Collected
+136,2026-10-18 14:15:00,Hoàng Hữu Long,(individual),Lê Văn Nam,Delivered,Paid,64000,Paid,3330000,3330000,0,Fully Collected
+119,2026-09-10 13:29:00,Nguyễn Bảo Linh,(individual),Lê Hữu Long,Delivered,Paid,28000,Paid,0,0,0,Not Required
+142,2026-10-27 10:45:00,Nguyễn Bảo Linh,(individual),Lê Hữu Long,Delivered,Paid,27000,Paid,2450000,2450000,0,Fully Collected
+156,2026-11-15 23:13:00,Nguyễn Bảo Linh,(individual),Vũ Văn Tuấn,In Transit,In Transit,32000,Paid,1860000,0,1860000,Uncollected
+55,2026-05-16 07:30:00,Nguyễn Xuân Nam,(individual),Nguyễn Tuấn Vinh,Delivered,Paid,42000,Paid,0,0,0,Not Required
+148,2026-11-08 07:37:00,Nguyễn Xuân Nam,(individual),Phạm Minh Hùng,Delivered,Paid,40000,Paid,3775000,3775000,0,Fully Collected
+164,2026-11-17 12:16:00,Nguyễn Xuân Nam,(individual),,Pending,Pending,28000,Unpaid,4465000,0,4465000,Uncollected
+50,2026-05-09 19:23:00,Vũ Hồng Huyền,(individual),Lê Hữu Long,Delivered,Paid,39000,Paid,1765000,1765000,0,Fully Collected
+132,2026-10-10 16:23:00,Vũ Hồng Huyền,(individual),Vũ Văn Tuấn,Delivered,Paid,38000,Paid,4110000,4110000,0,Fully Collected
+20,2026-02-09 15:57:00,Lê Minh Tuấn,(individual),Lê Mạnh Hải,Delivered,Paid,29000,Paid,2400000,2400000,0,Fully Collected
+28,2026-02-22 14:01:00,Nguyễn Mạnh Lâm,(individual),Lương Hữu Tuấn,Delivered,Paid,74000,Paid,395000,395000,0,Fully Collected
+111,2026-08-31 08:25:00,Nguyễn Mạnh Lâm,(individual),Lương Hữu Tuấn,Delivered,Delivered,63000,Unpaid,0,0,0,Not Required
+2,2025-12-12 13:46:00,Phạm Văn Đạt,(individual),Phạm Minh Hùng,Delivered,Paid,33000,Paid,2410000,2410000,0,Fully Collected
+5,2026-01-04 19:20:00,Phạm Văn Đạt,(individual),Phạm Minh Hùng,Delivered,Paid,31000,Paid,2495000,2495000,0,Fully Collected
+123,2026-09-22 17:21:00,Phạm Văn Đạt,(individual),Trần Văn Hải,Delivered,Paid,44000,Paid,3875000,3875000,0,Fully Collected
+137,2026-10-18 18:41:00,Phạm Văn Đạt,(individual),Đỗ Mạnh Sơn,Delivered,Paid,52000,Paid,0,0,0,Not Required
+165,2026-11-17 13:16:00,Phạm Văn Đạt,(individual),,Pending,Pending,52000,Paid,0,0,0,Not Required
+46,2026-04-14 19:10:00,Nguyễn Minh Huyền,(individual),Trần Văn Hải,Delivered,Paid,48000,Paid,4460000,4460000,0,Fully Collected
+56,2026-05-16 14:11:00,Nguyễn Minh Huyền,(individual),Lương Hữu Tuấn,Delivered,Delivered,48000,Unpaid,2920000,1112000,1808000,Partially Collected
+144,2026-10-31 16:42:00,Nguyễn Minh Huyền,(individual),Vũ Văn Tuấn,Delivered,Paid,34000,Paid,0,0,0,Not Required
+158,2026-11-16 15:43:00,Nguyễn Minh Huyền,(individual),Lê Mạnh Hải,In Transit,In Transit,33000,Paid,1210000,0,1210000,Uncollected
+17,2026-01-31 07:52:00,Nguyễn Minh Trung,(individual),Nguyễn Tuấn Vinh,Delivered,Paid,31000,Paid,295000,295000,0,Fully Collected
+39,2026-03-23 10:08:00,Nguyễn Minh Trung,(individual),Lê Mạnh Hải,Delivered,Paid,33000,Paid,805000,805000,0,Fully Collected
+109,2026-08-27 18:45:00,Nguyễn Minh Trung,(individual),Đỗ Quang Thắng,Delivered,Paid,33000,Paid,0,0,0,Not Required
+116,2026-09-08 10:43:00,Nguyễn Minh Trung,(individual),Tạ Bảo Hà,Delivered,Paid,27000,Paid,2155000,2155000,0,Fully Collected
+125,2026-09-28 10:41:00,Nguyễn Minh Trung,(individual),Trần Văn Hải,Delivered,Paid,60000,Paid,3330000,3330000,0,Fully Collected
+131,2026-10-06 12:07:00,Nguyễn Minh Trung,(individual),Lê Mạnh Hải,Delivered,Paid,33000,Paid,2430000,2430000,0,Fully Collected

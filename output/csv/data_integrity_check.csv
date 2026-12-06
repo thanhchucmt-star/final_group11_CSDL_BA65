@@ -1,0 +1,10 @@
+﻿rule_name,violations
+R1 cod_status matches COD collections,0
+R2 fee_status matches customer payments,0
+R3 Delivered order has exactly one delivered attempt,0
+R4 delivery_date equals end time of delivered attempt,0
+R5 at most one attempt in progress per order,0
+R6 In Transit order has an attempt in progress,0
+R7 COD collected never exceeds COD amount,0
+R8 driver hand-over never exceeds COD cash collected,0
+R9 current status and time equal last audit-trail entry,0
