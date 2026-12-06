@@ -1,0 +1,4 @@
+PASS  C1 same order, same driver, 2 concurrent calls x 10: 10/10 rounds ended with exactly one open attempt
+PASS  C2 driver at 4/5, 2 concurrent calls: final load 5 (limit 5); results ['REJECTED: Driver 7 already carries 5 orders in progress (limit 5)', 'OK: Assignment 186 created, order 182 is now In Transit']
+PASS  C3 two concurrent COD inserts above the COD amount: collected 600,000 of 1,000,000; ['accepted', 'rejected: Over-collection: only 400000.00 of COD remains for order 183']
+Integrity check after concurrency tests: all rules pass

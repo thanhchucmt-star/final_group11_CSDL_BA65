@@ -1,0 +1,190 @@
+Rebuilding delivery_logistics from 01_schema_and_data.sql, 02_views_procedures_triggers.sql, 03_security_roles.sql
+[PASS] B01    10 base tables
+[PASS] B02    6 views
+[PASS] B03    3 stored procedures
+[PASS] B04    9 triggers
+[PASS] B05    10 foreign keys
+[PASS] B06    15 CHECK constraints
+[PASS] B07    9 UNIQUE constraints
+[PASS] B08    every table uses InnoDB
+[PASS] B09    every table uses utf8mb4
+[PASS] B10    every table has a primary key
+[PASS] B11    server is MySQL 8.0.16 or later (CHECK constraints enforced)
+[PASS] D01    customer: at least 20 rows
+[PASS] D02    delivery_order: at least 40 rows
+[PASS] D03    driver: at least 10 rows
+[PASS] D04    route: at least 15 rows
+[PASS] D05    cod_collection: at least 50 rows
+[PASS] D06    staff: at least 10 rows
+[PASS] D07    some orders paid their COD in part (Partially Collected)
+[PASS] D08    some orders paid their COD in full (Fully Collected)
+[PASS] D09    some COD was collected in two or more parts
+[PASS] D10    orders in Pending, In Transit and Delivered are present
+[PASS] K01    chk_customer_email rejects a malformed e-mail
+[PASS] K02    chk_route_dist rejects distance 0
+[PASS] K03    chk_route_time rejects time 0
+[PASS] K04    chk_order_fee rejects a negative fee
+[PASS] K05    chk_order_cod rejects a negative COD amount
+[PASS] K06    chk_order_dates rejects delivery before order
+[PASS] K07    chk_order_cod_flag rejects COD status that contradicts the COD amount
+[PASS] K08    chk_order_status_time rejects a status time before the order date
+[PASS] K09    chk_or_seq rejects leg number 11
+[PASS] K10    chk_asg_start rejects a start before the assignment
+[PASS] K11    chk_asg_end rejects an end before the start
+[PASS] K12    chk_asg_done rejects a closed attempt without end time
+[PASS] K13    chk_cod_amount rejects a zero collection
+[PASS] K14    chk_pay_amount rejects a zero payment
+[PASS] K15    chk_order_delivered: a Delivered order keeps a delivery date (trigger refills it, CHECK backs it)
+[PASS] F01    fk_order_customer rejects an unknown customer
+[PASS] F02    fk_order_staff rejects an unknown staff member
+[PASS] F03    fk_or_order rejects a leg for an unknown order
+[PASS] F04    fk_or_route rejects an unknown route
+[PASS] F05    fk_asg_order: an order with attempts cannot be deleted (RESTRICT)
+[PASS] F06    fk_asg_driver: a driver with attempts cannot be deleted (RESTRICT)
+[PASS] F07    fk_asg_staff rejects an unknown dispatcher
+[PASS] F08    fk_cod_order rejects COD for an unknown order
+[PASS] F09    fk_pay_order rejects a payment for an unknown order
+[PASS] F10    fk_osh_order rejects history for an unknown order
+[PASS] U01    uq_customer_phone rejects a duplicate phone
+[PASS] U02    uq_customer_email rejects a duplicate e-mail
+[PASS] U03    uq_driver_phone rejects a duplicate phone
+[PASS] U04    uq_driver_vehicle rejects a duplicate plate
+[PASS] U05    uq_driver_license rejects a duplicate licence
+[PASS] U06    uq_staff_phone rejects a duplicate phone
+[PASS] U07    uq_staff_email rejects a duplicate e-mail
+[PASS] U08    uq_route_name rejects a duplicate route name
+[PASS] U09    uq_order_route_seq rejects two legs with the same sequence number
+[PASS] N01    NOT NULL: an order needs a receiver phone
+[PASS] N02    ENUM: an unknown payment type is rejected (strict mode)
+[PASS] V01    v_order_summary has one row per non-cancelled order
+[PASS] V02    v_order_summary: total COD collected equals COD_COLLECTION
+[PASS] V03    v_order_summary: cod_remaining = cod_amount - total_collected on every row
+[PASS] V04    v_order_summary: driver is the driver of the latest attempt on every row
+[PASS] V05    v_monthly_shipping_revenue: orders per month add up to all orders
+[PASS] V06    v_monthly_shipping_revenue: delivered orders add up
+[PASS] V07    v_monthly_shipping_revenue: fee billed equals the fees of non-cancelled orders
+[PASS] V08    v_monthly_shipping_revenue: fee received equals customer payments
+[PASS] V09    v_monthly_shipping_revenue: COD collected equals COD_COLLECTION
+[PASS] V10    v_driver_performance: successful deliveries equal delivered attempts
+[PASS] V11    v_driver_performance: failed deliveries equal failed attempts
+[PASS] V12    v_driver_performance: cash on hand = cash collected - cash handed over (every driver)
+[PASS] V13    v_driver_performance: success rate between 0 and 100
+[PASS] V14    v_cod_outstanding lists every delivered COD order not fully collected
+[PASS] V15    v_cod_outstanding: remaining amount equals COD amount minus collections
+[PASS] V16    v_data_as_of equals the latest business event in the data
+[PASS] V17    v_cod_outstanding: ages are measured from v_data_as_of, not the server clock
+[PASS] V18    v_cod_outstanding: order 107 is 83 days old on any run date (reproducible)
+[PASS] V19    v_data_integrity_check: all 9 rules return 0 on the loaded data
+[PASS] V20    overall_status follows the brief's rules on every order (recomputed in Python)
+[PASS] V21    v_order_summary shows overall_status equal to the table
+[PASS] P01    report.py runs under the read-only account and exits with code 0
+[PASS] P02    report.py writes 5 charts and 8 CSV files
+[PASS] P03    report.py reads the integrity view and reports all 9 rules passing
+[PASS] P04    report.py calls sp_monthly_cod_report and prints its OUT total
+[PASS] T01    T1 forces a new order to Pending whatever the INSERT says
+[PASS] T02    T1 derives cod_status Uncollected and fee_status Unpaid
+[PASS] T03    T1 sets the status time to the order time
+[PASS] T04    T8 writes the first audit entry (NULL -> Pending) at the order time
+[PASS] T05    T1: no COD and no fee gives Not Required and Paid
+[PASS] T06    T2 rejects COD on an order not yet picked up
+[PASS] T07    T2 rejects COD on a cancelled order
+[PASS] T08    T2 rejects COD on an order without COD
+[PASS] T09    T2 rejects a collection above the COD still owed
+[PASS] T10    T3 sets Partially Collected after a partial collection
+[PASS] T11    T3 sets Fully Collected when the total reaches cod_amount
+[PASS] T12    brief rule: COD complete and fee paid -> overall status Paid (order 158)
+[PASS] T13    the physical status is untouched by money (order 158 stays In Transit)
+[PASS] T14    T4 rejects a fee payment above the fee still owed
+[PASS] T15    T4 rejects a driver hand-over above the cash collected
+[PASS] T16    T5 sets Partially Paid after part of the fee
+[PASS] T17    T5 sets Paid when the fee is covered
+[PASS] T18    T7 rejects Pending -> Delivered
+[PASS] T19    T7 rejects In Transit -> Cancelled
+[PASS] T20    T7 rejects Delivered -> Pending
+[PASS] T21    T7 rejects Delivered -> In Transit
+[PASS] T22    T7 rejects Delivered -> Cancelled
+[PASS] T23    T7 rejects Cancelled -> Pending
+[PASS] T24    T7 rejects Cancelled -> In Transit
+[PASS] T25    T7 rejects Cancelled -> Delivered
+[PASS] T26    T7 accepts Pending -> Cancelled
+[PASS] T27    T7 accepts Pending -> In Transit
+[PASS] T28    T7 accepts In Transit -> Pending
+[PASS] T29    T7 accepts In Transit -> Delivered
+[PASS] T30    T7 rejects a status time earlier than the previous change
+[PASS] T31    T9 logs the change with the business time carried by the statement
+[PASS] S01    sp_assign_driver assigns a Pending order and returns a confirmation
+[PASS] S02    the order moves to In Transit
+[PASS] S03    the audit trail records In Transit at the assignment time
+[PASS] S04    reassignment updates the open attempt instead of adding one
+[PASS] S05    sp_assign_driver raises SQLSTATE 45000: same driver twice
+[PASS] S06    sp_assign_driver raises SQLSTATE 45000: driver on leave
+[PASS] S07    sp_assign_driver raises SQLSTATE 45000: wrong fleet for the route
+[PASS] S08    sp_assign_driver raises SQLSTATE 45000: order already delivered
+[PASS] S09    sp_assign_driver raises SQLSTATE 45000: unknown order
+[PASS] S10    sp_assign_driver raises SQLSTATE 45000: unknown driver
+[PASS] S11    sp_assign_driver raises SQLSTATE 45000: assignment before the order date
+[PASS] S12    an SQL error inside the call is re-raised and rolled back
+[PASS] S13    sp_assign_driver raises SQLSTATE 45000: order without a planned route
+[PASS] S14    sp_assign_driver refuses a sixth open order for one driver
+[PASS] S15    sp_complete_delivery closes the attempt as Delivered
+[PASS] S16    T6 then sets the order Delivered with the delivery time
+[PASS] S17    sp_complete_delivery raises SQLSTATE 45000: attempt already closed
+[PASS] S18    sp_complete_delivery raises SQLSTATE 45000: unknown attempt
+[PASS] S19    sp_complete_delivery raises SQLSTATE 45000: end before start
+[PASS] S20    a failed attempt sends the order back to Pending (T6)
+[PASS] S21    the order can be reassigned and both attempts are kept
+[PASS] M01    sp_monthly_cod_report 2025-12: OUT total and daily rows equal COD_COLLECTION
+[PASS] M02    sp_monthly_cod_report 2026-01: OUT total and daily rows equal COD_COLLECTION
+[PASS] M03    sp_monthly_cod_report 2026-02: OUT total and daily rows equal COD_COLLECTION
+[PASS] M04    sp_monthly_cod_report 2026-03: OUT total and daily rows equal COD_COLLECTION
+[PASS] M05    sp_monthly_cod_report 2026-04: OUT total and daily rows equal COD_COLLECTION
+[PASS] M06    sp_monthly_cod_report 2026-05: OUT total and daily rows equal COD_COLLECTION
+[PASS] M07    sp_monthly_cod_report 2026-06: OUT total and daily rows equal COD_COLLECTION
+[PASS] M08    sp_monthly_cod_report 2026-07: OUT total and daily rows equal COD_COLLECTION
+[PASS] M09    sp_monthly_cod_report 2026-08: OUT total and daily rows equal COD_COLLECTION
+[PASS] M10    sp_monthly_cod_report 2026-09: OUT total and daily rows equal COD_COLLECTION
+[PASS] M11    sp_monthly_cod_report 2026-10: OUT total and daily rows equal COD_COLLECTION
+[PASS] M12    sp_monthly_cod_report 2026-11: OUT total and daily rows equal COD_COLLECTION
+[PASS] M13    sp_monthly_cod_report: a month without COD returns no rows and total 0
+[PASS] M14    sp_monthly_cod_report rejects month 0
+[PASS] M15    sp_monthly_cod_report rejects month 13
+[PASS] R01    dispatcher can read v_order_summary
+[PASS] R02    dispatcher cannot UPDATE delivery_order directly
+[PASS] R03    dispatcher cannot DELETE assignment rows
+[PASS] R04    dispatcher cannot INSERT payments
+[PASS] R05    dispatcher can EXECUTE sp_assign_driver (reaches the business check, not a privilege error)
+[PASS] R06    dispatcher cannot EXECUTE sp_monthly_cod_report
+[PASS] R07    accountant can INSERT a payment (rolled back)
+[PASS] R08    accountant cannot UPDATE a payment
+[PASS] R09    accountant cannot DELETE a payment
+[PASS] R10    accountant cannot DELETE a COD collection
+[PASS] R11    analyst account can read every view
+[PASS] R12    analyst account cannot INSERT
+[PASS] R13    analyst account cannot UPDATE
+[PASS] R14    analyst account can EXECUTE sp_monthly_cod_report
+[PASS] R15    analyst account cannot EXECUTE sp_assign_driver
+[PASS] C01    same order, same driver, 2 concurrent calls x 10: one attempt each round
+[PASS] C02    driver at 4/5 receives 2 orders at once: load stops at 5
+[PASS] C03    two concurrent COD inserts above the COD amount: one rejected
+[PASS] I01    after all tests: R1 cod_status matches COD collections
+[PASS] I02    after all tests: R2 fee_status matches customer payments
+[PASS] I03    after all tests: R3 Delivered order has exactly one delivered attempt
+[PASS] I04    after all tests: R4 delivery_date equals end time of delivered attempt
+[PASS] I05    after all tests: R5 at most one attempt in progress per order
+[PASS] I06    after all tests: R6 In Transit order has an attempt in progress
+[PASS] I07    after all tests: R7 COD collected never exceeds COD amount
+[PASS] I08    after all tests: R8 driver hand-over never exceeds COD cash collected
+[PASS] I09    after all tests: R9 current status and time equal last audit-trail entry
+
+============================================================
+TOTAL: 176/176 checks passed, 0 failed  (run 2026-12-06 23:10, 2s)
+Schema        11/11 
+Sample data   10/10 
+Constraints   36/36 
+Views         21/21 
+Python         4/4  
+Triggers      31/31 
+Procedures    36/36 
+Security      15/15 
+Concurrency    3/3  
+Integrity      9/9  

@@ -1,0 +1,185 @@
+id,group,check,result,detail
+B01,Schema,10 base tables,PASS,found 10
+B02,Schema,6 views,PASS,found 6
+B03,Schema,3 stored procedures,PASS,found 3
+B04,Schema,9 triggers,PASS,found 9
+B05,Schema,10 foreign keys,PASS,found 10
+B06,Schema,15 CHECK constraints,PASS,found 15
+B07,Schema,9 UNIQUE constraints,PASS,found 9
+B08,Schema,every table uses InnoDB,PASS,found 0
+B09,Schema,every table uses utf8mb4,PASS,found 0
+B10,Schema,every table has a primary key,PASS,found 0
+B11,Schema,server is MySQL 8.0.16 or later (CHECK constraints enforced),PASS,8.0.46-0ubuntu0.24.04.5
+D01,Sample data,customer: at least 20 rows,PASS,25 rows
+D02,Sample data,delivery_order: at least 40 rows,PASS,166 rows
+D03,Sample data,driver: at least 10 rows,PASS,12 rows
+D04,Sample data,route: at least 15 rows,PASS,15 rows
+D05,Sample data,cod_collection: at least 50 rows,PASS,113 rows
+D06,Sample data,staff: at least 10 rows,PASS,10 rows
+D07,Sample data,some orders paid their COD in part (Partially Collected),PASS,
+D08,Sample data,some orders paid their COD in full (Fully Collected),PASS,
+D09,Sample data,some COD was collected in two or more parts,PASS,
+D10,Sample data,"orders in Pending, In Transit and Delivered are present",PASS,"['Cancelled', 'Delivered', 'In Transit', 'Pending']"
+K01,Constraints,chk_customer_email rejects a malformed e-mail,PASS,Check constraint 'chk_customer_email' is violated.
+K02,Constraints,chk_route_dist rejects distance 0,PASS,Check constraint 'chk_route_dist' is violated.
+K03,Constraints,chk_route_time rejects time 0,PASS,Check constraint 'chk_route_time' is violated.
+K04,Constraints,chk_order_fee rejects a negative fee,PASS,Check constraint 'chk_order_fee' is violated.
+K05,Constraints,chk_order_cod rejects a negative COD amount,PASS,Check constraint 'chk_order_cod' is violated.
+K06,Constraints,chk_order_dates rejects delivery before order,PASS,Check constraint 'chk_order_dates' is violated.
+K07,Constraints,chk_order_cod_flag rejects COD status that contradicts the COD amount,PASS,Check constraint 'chk_order_cod_flag' is violated.
+K08,Constraints,chk_order_status_time rejects a status time before the order date,PASS,Check constraint 'chk_order_status_time' is violated.
+K09,Constraints,chk_or_seq rejects leg number 11,PASS,Check constraint 'chk_or_seq' is violated.
+K10,Constraints,chk_asg_start rejects a start before the assignment,PASS,Check constraint 'chk_asg_start' is violated.
+K11,Constraints,chk_asg_end rejects an end before the start,PASS,Check constraint 'chk_asg_end' is violated.
+K12,Constraints,chk_asg_done rejects a closed attempt without end time,PASS,Check constraint 'chk_asg_done' is violated.
+K13,Constraints,chk_cod_amount rejects a zero collection,PASS,Check constraint 'chk_cod_amount' is violated.
+K14,Constraints,chk_pay_amount rejects a zero payment,PASS,Check constraint 'chk_pay_amount' is violated.
+K15,Constraints,"chk_order_delivered: a Delivered order keeps a delivery date (trigger refills it, CHECK backs it)",PASS,
+F01,Constraints,fk_order_customer rejects an unknown customer,PASS,"Cannot add or update a child row: a foreign key constraint fails (`delivery_logistics`.`delivery_order`, CONSTRAINT `fk_order_customer` FOREIGN KEY (`customer_id`) REFERENCES `customer` (`customer_id`) ON DELETE RESTRICT ON UPDATE CASCADE)"
+F02,Constraints,fk_order_staff rejects an unknown staff member,PASS,"Cannot add or update a child row: a foreign key constraint fails (`delivery_logistics`.`delivery_order`, CONSTRAINT `fk_order_staff` FOREIGN KEY (`created_by`) REFERENCES `staff` (`staff_id`) ON DELETE SET NULL ON UPDATE CASCADE)"
+F03,Constraints,fk_or_order rejects a leg for an unknown order,PASS,"Cannot add or update a child row: a foreign key constraint fails (`delivery_logistics`.`order_route`, CONSTRAINT `fk_or_order` FOREIGN KEY (`order_id`) REFERENCES `delivery_order` (`order_id`) ON DELETE CASCADE ON UPDATE CASCADE)"
+F04,Constraints,fk_or_route rejects an unknown route,PASS,"Cannot add or update a child row: a foreign key constraint fails (`delivery_logistics`.`order_route`, CONSTRAINT `fk_or_route` FOREIGN KEY (`route_id`) REFERENCES `route` (`route_id`) ON DELETE RESTRICT ON UPDATE CASCADE)"
+F05,Constraints,fk_asg_order: an order with attempts cannot be deleted (RESTRICT),PASS,"Cannot delete or update a parent row: a foreign key constraint fails (`delivery_logistics`.`assignment`, CONSTRAINT `fk_asg_order` FOREIGN KEY (`order_id`) REFERENCES `delivery_order` (`order_id`) ON DELETE RESTRICT ON UPDATE RESTRICT)"
+F06,Constraints,fk_asg_driver: a driver with attempts cannot be deleted (RESTRICT),PASS,"Cannot delete or update a parent row: a foreign key constraint fails (`delivery_logistics`.`assignment`, CONSTRAINT `fk_asg_driver` FOREIGN KEY (`driver_id`) REFERENCES `driver` (`driver_id`) ON DELETE RESTRICT ON UPDATE CASCADE)"
+F07,Constraints,fk_asg_staff rejects an unknown dispatcher,PASS,"Cannot add or update a child row: a foreign key constraint fails (`delivery_logistics`.`assignment`, CONSTRAINT `fk_asg_staff` FOREIGN KEY (`assigned_by`) REFERENCES `staff` (`staff_id`) ON DELETE SET NULL ON UPDATE CASCADE)"
+F08,Constraints,fk_cod_order rejects COD for an unknown order,PASS,"Cannot add or update a child row: a foreign key constraint fails (`delivery_logistics`.`cod_collection`, CONSTRAINT `fk_cod_order` FOREIGN KEY (`order_id`) REFERENCES `delivery_order` (`order_id`) ON DELETE RESTRICT ON UPDATE RESTRICT)"
+F09,Constraints,fk_pay_order rejects a payment for an unknown order,PASS,"Cannot add or update a child row: a foreign key constraint fails (`delivery_logistics`.`payment`, CONSTRAINT `fk_pay_order` FOREIGN KEY (`order_id`) REFERENCES `delivery_order` (`order_id`) ON DELETE RESTRICT ON UPDATE RESTRICT)"
+F10,Constraints,fk_osh_order rejects history for an unknown order,PASS,"Cannot add or update a child row: a foreign key constraint fails (`delivery_logistics`.`order_status_history`, CONSTRAINT `fk_osh_order` FOREIGN KEY (`order_id`) REFERENCES `delivery_order` (`order_id`) ON DELETE CASCADE ON UPDATE CASCADE)"
+U01,Constraints,uq_customer_phone rejects a duplicate phone,PASS,Duplicate entry '0748930329' for key 'customer.uq_customer_phone'
+U02,Constraints,uq_customer_email rejects a duplicate e-mail,PASS,Duplicate entry 'bui.van.thang79@example.com' for key 'customer.uq_customer_email'
+U03,Constraints,uq_driver_phone rejects a duplicate phone,PASS,Duplicate entry '0920884484' for key 'driver.uq_driver_phone'
+U04,Constraints,uq_driver_vehicle rejects a duplicate plate,PASS,Duplicate entry '29-D7 841.60' for key 'driver.uq_driver_vehicle'
+U05,Constraints,uq_driver_license rejects a duplicate licence,PASS,Duplicate entry '760229975455' for key 'driver.uq_driver_license'
+U06,Constraints,uq_staff_phone rejects a duplicate phone,PASS,Duplicate entry '0345536905' for key 'staff.uq_staff_phone'
+U07,Constraints,uq_staff_email rejects a duplicate e-mail,PASS,Duplicate entry 'hoa.tran1@company.example' for key 'staff.uq_staff_email'
+U08,Constraints,uq_route_name rejects a duplicate route name,PASS,Duplicate entry 'Mỹ Đình Hub - Cầu Giấy' for key 'route.uq_route_name'
+U09,Constraints,uq_order_route_seq rejects two legs with the same sequence number,PASS,Duplicate entry '1-1' for key 'order_route.uq_order_route_seq'
+N01,Constraints,NOT NULL: an order needs a receiver phone,PASS,Column 'receiver_phone' cannot be null
+N02,Constraints,ENUM: an unknown payment type is rejected (strict mode),PASS,Data truncated for column 'payment_type' at row 1
+V01,Views,v_order_summary has one row per non-cancelled order,PASS,view 157 vs base 157
+V02,Views,v_order_summary: total COD collected equals COD_COLLECTION,PASS,view 226300000.00 vs base 226300000.00
+V03,Views,v_order_summary: cod_remaining = cod_amount - total_collected on every row,PASS,view 0 vs base 0
+V04,Views,v_order_summary: driver is the driver of the latest attempt on every row,PASS,view 0 vs base 0
+V05,Views,v_monthly_shipping_revenue: orders per month add up to all orders,PASS,view 166 vs base 166
+V06,Views,v_monthly_shipping_revenue: delivered orders add up,PASS,view 146 vs base 146
+V07,Views,v_monthly_shipping_revenue: fee billed equals the fees of non-cancelled orders,PASS,view 6240000.00 vs base 6240000.00
+V08,Views,v_monthly_shipping_revenue: fee received equals customer payments,PASS,view 5553000.00 vs base 5553000.00
+V09,Views,v_monthly_shipping_revenue: COD collected equals COD_COLLECTION,PASS,view 226300000.00 vs base 226300000.00
+V10,Views,v_driver_performance: successful deliveries equal delivered attempts,PASS,view 146 vs base 146
+V11,Views,v_driver_performance: failed deliveries equal failed attempts,PASS,view 20 vs base 20
+V12,Views,v_driver_performance: cash on hand = cash collected - cash handed over (every driver),PASS,view 0 vs base 0
+V13,Views,v_driver_performance: success rate between 0 and 100,PASS,view 0 vs base 0
+V14,Views,v_cod_outstanding lists every delivered COD order not fully collected,PASS,view 6 vs base 6
+V15,Views,v_cod_outstanding: remaining amount equals COD amount minus collections,PASS,view 6395000.00 vs base 6395000.00
+V16,Views,v_data_as_of equals the latest business event in the data,PASS,view 2026-11-17 14:45:00 vs base 2026-11-17 14:45:00
+V17,Views,"v_cod_outstanding: ages are measured from v_data_as_of, not the server clock",PASS,view 0 vs base 0
+V18,Views,v_cod_outstanding: order 107 is 83 days old on any run date (reproducible),PASS,view 83 vs base 83
+V19,Views,v_data_integrity_check: all 9 rules return 0 on the loaded data,PASS,[]
+V20,Views,overall_status follows the brief's rules on every order (recomputed in Python),PASS,0 mismatches
+V21,Views,v_order_summary shows overall_status equal to the table,PASS,view 0 vs base 0
+P01,Python,report.py runs under the read-only account and exits with code 0,PASS,"VND
+   Nguyễn Minh Kiên              213,000 VND
+   Trần Văn Hải                1,100,000 VND
+Average time in 'Pending': 4.89 h over 180 episodes
+Average time in 'In Transit': 4.07 h over 166 episodes
+Integrity check: all 9 rules pass
+Charts -> /tmp/tmpt0bdqzmo/charts
+CSV    -> /tmp/tmpt0bdqzmo/csv
+"
+P02,Python,report.py writes 5 charts and 8 CSV files,PASS,"5 charts, 8 CSV"
+P03,Python,report.py reads the integrity view and reports all 9 rules passing,PASS,
+P04,Python,report.py calls sp_monthly_cod_report and prints its OUT total,PASS,
+T01,Triggers,T1 forces a new order to Pending whatever the INSERT says,PASS,Pending
+T02,Triggers,T1 derives cod_status Uncollected and fee_status Unpaid,PASS,"('Uncollected', 'Unpaid')"
+T03,Triggers,T1 sets the status time to the order time,PASS,2026-11-17 18:05:00
+T04,Triggers,T8 writes the first audit entry (NULL -> Pending) at the order time,PASS,"[(None, 'Pending', datetime.datetime(2026, 11, 17, 18, 5))]"
+T05,Triggers,T1: no COD and no fee gives Not Required and Paid,PASS,"('Not Required', 'Paid')"
+T06,Triggers,T2 rejects COD on an order not yet picked up,PASS,COD cannot be collected for an order that is Pending
+T07,Triggers,T2 rejects COD on a cancelled order,PASS,COD cannot be collected for an order that is Cancelled
+T08,Triggers,T2 rejects COD on an order without COD,PASS,Order has no COD amount to collect
+T09,Triggers,T2 rejects a collection above the COD still owed,PASS,Over-collection: only 3740000.00 of COD remains for order 151
+T10,Triggers,T3 sets Partially Collected after a partial collection,PASS,"('Partially Collected', 'In Transit')"
+T11,Triggers,T3 sets Fully Collected when the total reaches cod_amount,PASS,"('Fully Collected', 'Paid', 'In Transit')"
+T12,Triggers,brief rule: COD complete and fee paid -> overall status Paid (order 158),PASS,"('Fully Collected', 'Paid', 'In Transit')"
+T13,Triggers,the physical status is untouched by money (order 158 stays In Transit),PASS,"('Fully Collected', 'Paid', 'In Transit')"
+T14,Triggers,T4 rejects a fee payment above the fee still owed,PASS,Customer payment exceeds the amount due (0.00 remaining) for order 1
+T15,Triggers,T4 rejects a driver hand-over above the cash collected,PASS,Driver payment exceeds the amount due (0.00 remaining) for order 151
+T16,Triggers,T5 sets Partially Paid after part of the fee,PASS,Partially Paid
+T17,Triggers,T5 sets Paid when the fee is covered,PASS,Paid
+T18,Triggers,T7 rejects Pending -> Delivered,PASS,Illegal status change for order 166: Pending -> Delivered
+T19,Triggers,T7 rejects In Transit -> Cancelled,PASS,Illegal status change for order 159: In Transit -> Cancelled
+T20,Triggers,T7 rejects Delivered -> Pending,PASS,Illegal status change for order 1: Delivered -> Pending
+T21,Triggers,T7 rejects Delivered -> In Transit,PASS,Illegal status change for order 1: Delivered -> In Transit
+T22,Triggers,T7 rejects Delivered -> Cancelled,PASS,Illegal status change for order 1: Delivered -> Cancelled
+T23,Triggers,T7 rejects Cancelled -> Pending,PASS,Illegal status change for order 7: Cancelled -> Pending
+T24,Triggers,T7 rejects Cancelled -> In Transit,PASS,Illegal status change for order 7: Cancelled -> In Transit
+T25,Triggers,T7 rejects Cancelled -> Delivered,PASS,Illegal status change for order 7: Cancelled -> Delivered
+T26,Triggers,T7 accepts Pending -> Cancelled,PASS,
+T27,Triggers,T7 accepts Pending -> In Transit,PASS,
+T28,Triggers,T7 accepts In Transit -> Pending,PASS,
+T29,Triggers,T7 accepts In Transit -> Delivered,PASS,
+T30,Triggers,T7 rejects a status time earlier than the previous change,PASS,Status change time for order 159 is earlier than its previous status change
+T31,Triggers,T9 logs the change with the business time carried by the statement,PASS,"[('Pending', 'Cancelled', datetime.datetime(2026, 11, 17, 18, 10))]"
+S01,Procedures,sp_assign_driver assigns a Pending order and returns a confirmation,PASS,"Assignment 172 created, order 164 is now In Transit"
+S02,Procedures,the order moves to In Transit,PASS,In Transit
+S03,Procedures,the audit trail records In Transit at the assignment time,PASS,"[('In Transit', datetime.datetime(2026, 11, 17, 16, 30))]"
+S04,Procedures,reassignment updates the open attempt instead of adding one,PASS,Order 164 reassigned from driver 3 to driver 5
+S05,Procedures,sp_assign_driver raises SQLSTATE 45000: same driver twice,PASS,Order 164 is already assigned to driver 5
+S06,Procedures,sp_assign_driver raises SQLSTATE 45000: driver on leave,PASS,Driver 8 is not available (On Leave)
+S07,Procedures,sp_assign_driver raises SQLSTATE 45000: wrong fleet for the route,PASS,Order 162 needs an Inter-Province driver; driver 3 is Inner City
+S08,Procedures,sp_assign_driver raises SQLSTATE 45000: order already delivered,PASS,Order 1 is already Delivered
+S09,Procedures,sp_assign_driver raises SQLSTATE 45000: unknown order,PASS,Order 9999 does not exist
+S10,Procedures,sp_assign_driver raises SQLSTATE 45000: unknown driver,PASS,Driver 999 does not exist
+S11,Procedures,sp_assign_driver raises SQLSTATE 45000: assignment before the order date,PASS,Assigned date is earlier than the order date
+S12,Procedures,an SQL error inside the call is re-raised and rolled back,PASS,"Cannot add or update a child row: a foreign key constraint fails (`delivery_logistics`.`assignment`, CONSTRAINT `fk_asg_staff` FOREIGN KEY (`assigned_by`) REFERENCES `staff` (`staff_id`) ON DELETE SET NULL ON UPDATE CASCADE)"
+S13,Procedures,sp_assign_driver raises SQLSTATE 45000: order without a planned route,PASS,Order 171 has no planned route
+S14,Procedures,sp_assign_driver refuses a sixth open order for one driver,PASS,Driver 4 already carries 5 orders in progress (limit 5)
+S15,Procedures,sp_complete_delivery closes the attempt as Delivered,PASS,"Assignment 172 closed as Delivered, order 164 is now Delivered"
+S16,Procedures,T6 then sets the order Delivered with the delivery time,PASS,
+S17,Procedures,sp_complete_delivery raises SQLSTATE 45000: attempt already closed,PASS,Assignment 172 is already Delivered
+S18,Procedures,sp_complete_delivery raises SQLSTATE 45000: unknown attempt,PASS,Assignment 99999 does not exist
+S19,Procedures,sp_complete_delivery raises SQLSTATE 45000: end before start,PASS,End time is earlier than start time
+S20,Procedures,a failed attempt sends the order back to Pending (T6),PASS,Pending
+S21,Procedures,the order can be reassigned and both attempts are kept,PASS,2
+M01,Procedures,sp_monthly_cod_report 2025-12: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 8160000.00, rows 8160000.00, base 8160000.00"
+M02,Procedures,sp_monthly_cod_report 2026-01: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 13439000.00, rows 13439000.00, base 13439000.00"
+M03,Procedures,sp_monthly_cod_report 2026-02: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 23551000.00, rows 23551000.00, base 23551000.00"
+M04,Procedures,sp_monthly_cod_report 2026-03: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 14728000.00, rows 14728000.00, base 14728000.00"
+M05,Procedures,sp_monthly_cod_report 2026-04: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 18564000.00, rows 18564000.00, base 18564000.00"
+M06,Procedures,sp_monthly_cod_report 2026-05: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 27162000.00, rows 27162000.00, base 27162000.00"
+M07,Procedures,sp_monthly_cod_report 2026-06: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 19603000.00, rows 19603000.00, base 19603000.00"
+M08,Procedures,sp_monthly_cod_report 2026-07: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 13514000.00, rows 13514000.00, base 13514000.00"
+M09,Procedures,sp_monthly_cod_report 2026-08: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 21094000.00, rows 21094000.00, base 21094000.00"
+M10,Procedures,sp_monthly_cod_report 2026-09: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 31610000.00, rows 31610000.00, base 31610000.00"
+M11,Procedures,sp_monthly_cod_report 2026-10: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 17275000.00, rows 17275000.00, base 17275000.00"
+M12,Procedures,sp_monthly_cod_report 2026-11: OUT total and daily rows equal COD_COLLECTION,PASS,"OUT 17600000.00, rows 17600000.00, base 17600000.00"
+M13,Procedures,sp_monthly_cod_report: a month without COD returns no rows and total 0,PASS,0.00
+M14,Procedures,sp_monthly_cod_report rejects month 0,PASS,Month must be between 1 and 12
+M15,Procedures,sp_monthly_cod_report rejects month 13,PASS,Month must be between 1 and 12
+R01,Security,dispatcher can read v_order_summary,PASS,
+R02,Security,dispatcher cannot UPDATE delivery_order directly,PASS,UPDATE command denied to user 'dispatch_user'@'localhost' for table 'delivery_order'
+R03,Security,dispatcher cannot DELETE assignment rows,PASS,DELETE command denied to user 'dispatch_user'@'localhost' for table 'assignment'
+R04,Security,dispatcher cannot INSERT payments,PASS,INSERT command denied to user 'dispatch_user'@'localhost' for table 'payment'
+R05,Security,"dispatcher can EXECUTE sp_assign_driver (reaches the business check, not a privilege error)",PASS,Driver 8 is not available (On Leave)
+R06,Security,dispatcher cannot EXECUTE sp_monthly_cod_report,PASS,execute command denied to user 'dispatch_user'@'localhost' for routine 'delivery_logistics.sp_monthly_cod_report'
+R07,Security,accountant can INSERT a payment (rolled back),PASS,
+R08,Security,accountant cannot UPDATE a payment,PASS,UPDATE command denied to user 'account_user'@'localhost' for table 'payment'
+R09,Security,accountant cannot DELETE a payment,PASS,DELETE command denied to user 'account_user'@'localhost' for table 'payment'
+R10,Security,accountant cannot DELETE a COD collection,PASS,DELETE command denied to user 'account_user'@'localhost' for table 'cod_collection'
+R11,Security,analyst account can read every view,PASS,
+R12,Security,analyst account cannot INSERT,PASS,INSERT command denied to user 'report_app'@'localhost' for table 'cod_collection'
+R13,Security,analyst account cannot UPDATE,PASS,UPDATE command denied to user 'report_app'@'localhost' for table 'driver'
+R14,Security,analyst account can EXECUTE sp_monthly_cod_report,PASS,
+R15,Security,analyst account cannot EXECUTE sp_assign_driver,PASS,execute command denied to user 'report_app'@'localhost' for routine 'delivery_logistics.sp_assign_driver'
+C01,Concurrency,"same order, same driver, 2 concurrent calls x 10: one attempt each round",PASS,10/10 rounds ended with exactly one open attempt
+C02,Concurrency,driver at 4/5 receives 2 orders at once: load stops at 5,PASS,"final load 5 (limit 5); results ['REJECTED: Driver 7 already carries 5 orders in progress (limit 5)', 'OK: Assignment 192 created, order 190 is now In Transit']"
+C03,Concurrency,two concurrent COD inserts above the COD amount: one rejected,PASS,"collected 600,000 of 1,000,000; ['accepted', 'rejected: Over-collection: only 400000.00 of COD remains for order 191']"
+I01,Integrity,after all tests: R1 cod_status matches COD collections,PASS,0 violations
+I02,Integrity,after all tests: R2 fee_status matches customer payments,PASS,0 violations
+I03,Integrity,after all tests: R3 Delivered order has exactly one delivered attempt,PASS,0 violations
+I04,Integrity,after all tests: R4 delivery_date equals end time of delivered attempt,PASS,0 violations
+I05,Integrity,after all tests: R5 at most one attempt in progress per order,PASS,0 violations
+I06,Integrity,after all tests: R6 In Transit order has an attempt in progress,PASS,0 violations
+I07,Integrity,after all tests: R7 COD collected never exceeds COD amount,PASS,0 violations
+I08,Integrity,after all tests: R8 driver hand-over never exceeds COD cash collected,PASS,0 violations
+I09,Integrity,after all tests: R9 current status and time equal last audit-trail entry,PASS,0 violations

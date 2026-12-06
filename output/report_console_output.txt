@@ -1,0 +1,18 @@
+----------------------------------------------------------------
+DELIVERY & LOGISTICS REPORT   data as of 2026-11-17 14:45:00
+----------------------------------------------------------------
+Orders: 166 created, 146 delivered (88.0%)
+First-attempt delivery rate: 90.4% of delivered orders
+Shipping fee billed: 6,240,000 VND, received: 5,553,000 VND
+COD collected (all months): 226,300,000 VND
+COD collected in Nov 2026 (sp_monthly_cod_report): 17,600,000 VND
+COD still owed by receivers: 6,395,000 VND on 6 delivered orders
+COD cash not yet handed over by drivers:
+   Nguyễn Tuấn Vinh            3,590,000 VND
+   Nguyễn Minh Kiên              213,000 VND
+   Trần Văn Hải                1,100,000 VND
+Average time in 'Pending': 4.89 h over 180 episodes
+Average time in 'In Transit': 4.07 h over 166 episodes
+Integrity check: all 9 rules pass
+Charts -> output/charts
+CSV    -> output/csv
